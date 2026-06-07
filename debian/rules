@@ -1,0 +1,7 @@
+#!/usr/bin/make -f
+%:
+	DH_VERBOSE=1 dh $@ --buildsystem=meson
+
+# No override: use default dh_shlibdeps behavior to ensure proper dependency
+# detection against system packages (remove local /usr/local libs before
+# packaging if they interfere).

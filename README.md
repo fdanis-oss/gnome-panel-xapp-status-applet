@@ -7,3 +7,7 @@ Build with Meson:
 
 meson setup build && ninja -C build
 
+Build Debian package:
+
+dpkg-buildpackage -us -uc
+
